@@ -1,5 +1,7 @@
 # Repository Guidelines
 
+Before changing the curriculum, learning interface, or progress behavior, read [PROJECT_GUIDE.md](PROJECT_GUIDE.md) for the learner’s goals and the principles behind RoboAtlas.
+
 ## Project Structure
 
 RoboAtlas is a static React/TypeScript/Vite dashboard. `src/App.tsx` assembles the page; `src/components/` holds UI, `src/data/roadmap.ts` defines the current curriculum, and `src/lib/` manages current progress and backups. Retained version-1 modules live in `src/legacy/`. Styles: `src/styles.css`; assets: `public/`; tests: `tests/`, with historical tests named `legacy-*.test.ts`. Generated `dist/` and `test-results/` are ignored.
